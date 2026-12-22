@@ -22,6 +22,9 @@ github_username: annenakamoto
 minimal_mistakes_skin: default
 search: false
 
+url: "https://annenakamoto.github.io"
+baseurl: ""
+
 # Build settings
 markdown: kramdown
 remote_theme: mmistakes/minimal-mistakes
