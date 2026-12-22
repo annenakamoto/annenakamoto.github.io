@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://annenakamoto.github.io/sitemap.xml
